@@ -1,0 +1,10 @@
+id = "mcp-server-memoreal"
+name = "Memoreal MCP"
+description = "Deterministic long-term cognitive graph memory and 32-tool polyglot code intelligence for Zed AI."
+version = "0.1.0"
+schema_version = 1
+authors = ["Kolivri"]
+repository = "https://github.com/kolivritech/zed-memoreal-mcp"
+
+[context_servers.mcp-server-memoreal]
+name = "Memoreal Memory & Code Graph"
